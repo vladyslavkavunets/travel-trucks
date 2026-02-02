@@ -1,0 +1,111 @@
+.container {
+  border: 1px solid rgba(16, 24, 40, 0.2);
+  border-radius: 10px;
+  padding: 44px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  background-color: #fff;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.title {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.2;
+  color: #101828;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #475467;
+  margin-bottom: 24px;
+}
+
+.input {
+  width: 100%;
+  padding: 18px;
+  background-color: #F7F7F7;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  line-height: 1.25;
+  color: #101828;
+  outline: none;
+  border: 1px solid transparent;
+}
+
+.input::placeholder {
+  color: rgba(16, 24, 40, 0.6);
+}
+
+.inputError {
+  width: 100%;
+  padding: 18px;
+  background-color: #F7F7F7;
+  border-radius: 10px;
+  font-size: 16px;
+  line-height: 1.25;
+  color: #101828;
+  outline: none;
+  border: 1px solid #E44848;
+}
+
+.inputError::placeholder {
+  color: rgba(16, 24, 40, 0.6);
+}
+
+.errorText {
+  color: #E44848;
+  font-size: 12px;
+  margin-top: 4px;
+  margin-left: 4px;
+  line-height: 1.2;
+}
+
+.textarea {
+  width: 100%;
+  padding: 18px;
+  background-color: #F7F7F7;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  line-height: 1.25;
+  color: #101828;
+  outline: none;
+  height: 114px;
+  resize: none;
+}
+
+.textarea::placeholder {
+  color: rgba(16, 24, 40, 0.6);
+}
+
+.button {
+  margin-top: 24px;
+  border-radius: 200px;
+  padding: 16px 60px;
+  width: 160px;
+  height: 56px;
+  background-color: #E44848;
+  border: none;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.button:hover {
+  background-color: #D84343;
+}
+
+.dateInputWrapper {
+  position: relative;
+}

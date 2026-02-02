@@ -1,0 +1,118 @@
+.pageContainer {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 40px 64px;
+  font-family: 'Inter', sans-serif;
+  color: #101828;
+}
+
+.header {
+  margin-bottom: 24px;
+}
+
+.title {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.25;
+  margin-bottom: 8px;
+}
+
+.subHeader {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+  font-size: 16px;
+}
+
+.rating, .location {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.rating span {
+  text-decoration-line: underline;
+}
+
+.price {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.25;
+}
+
+.gallery {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  height: 310px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.imageWrapper {
+  flex: 1;
+  min-width: 0;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.description {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #475467;
+  margin-bottom: 44px;
+}
+
+.tabs {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid rgba(16, 24, 40, 0.2);
+  padding-bottom: 24px;
+}
+
+.tabButton {
+  background: none;
+  border: none;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.2;
+  color: #101828;
+  cursor: pointer;
+  position: relative;
+  padding: 0;
+}
+
+.tabButton.active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -27px;
+  width: 100%;
+  height: 5px;
+  background-color: #E44848;
+}
+
+.bottomContent {
+  display: flex;
+  gap: 44px;
+  align-items: stretch;
+}
+
+.leftColumn {
+  flex: 1;
+  max-width: 50%;
+}
+
+.rightColumn {
+  flex: 1;
+  max-width: 50%;
+}
